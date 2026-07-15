@@ -1,0 +1,9 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+# Ignore Models folder
+Models/
+
+# Ignore Original Dataset folder
+Original Dataset/
